@@ -1,0 +1,60 @@
+
+
+
+table thead th,table td {
+  border:1px solid #6d6b6b;
+  
+}
+
+ table thead th{
+ 
+  border-bottom:2px solid #201a1a;
+  color: black;
+  padding:10px 10px;
+}
+table td{
+  padding:15px 10px;
+ 
+}
+ table td:nth-child(1){
+  font-weight:bold
+}
+ table{
+  width: 100%;
+  border-collapse:collapse;
+  text-transform:capitalize;
+  text-align:left;
+ 
+}
+/*
+body {
+  background-color: #ccc;
+}
+
+.container {
+  width: 300px;
+  background-color: white;
+}*/
+/*
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  border: 1px solid black;
+}
+*/
+/* try removing the "hack" below to see how the table overflows the .body */
+/*.hack1{
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+}
+
+.hack2{
+  display: table-cell;
+  overflow-x: auto;
+  overflow-y: auto;
+  width: 100%;
+}*/
